@@ -1,5 +1,9 @@
 # Robotics VR Teleop Kit
 
+<p align="center">
+  <img src="assets/workflow.webp" alt="First-person view from the headset: Quest controllers teleoperating the bimanual TRLC-DK1 arms to move a small cube across the table" width="720">
+</p>
+
 A kit for teleoperating robot manipulators with a WebXR headset
 (Meta Quest). A web page served from your workstation runs in the Quest
 browser, streams 6-DoF controller poses over a WebSocket, and a Python

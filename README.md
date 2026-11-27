@@ -1,4 +1,4 @@
-# vr-teleop-kit
+# Robotics VR Teleop Kit
 
 A kit for teleoperating robot manipulators with a WebXR headset
 (Meta Quest). A web page served from your workstation runs in the Quest
